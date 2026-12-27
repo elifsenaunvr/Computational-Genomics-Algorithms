@@ -95,6 +95,3 @@ Timings depend on your machine, and scores vary with the random seed.
 - Scores rise with k, since each extra column can add mismatches.
 - **The planted motif was not recovered.** The planted 9-mers score 40 against their own consensus (`AGACTCTCA`), while the algorithms found lower-scoring motifs elsewhere in the random background. With 4 mutations in 9 bases and 10 strings of length 500, chance similarity among the ~4,900 candidate positions is stronger than the planted signal. A lower score therefore does not mean a better biological answer here. Using fewer mutations, more or shorter strings, or a longer motif would make recovery realistic.
 
-## License
-
-Add a license of your choice (for example MIT) before publishing.
